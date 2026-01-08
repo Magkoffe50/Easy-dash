@@ -19,7 +19,9 @@ export const AppLayout: React.FC<AppLayoutProps> = ({ children }) => {
   const { onLogoutRequest } = useAuthOrchestration();
 
   const handleMenuToggle = useCallback(() => {
-    setOpen(!isSidebarOpen);
+    if (window.innerWidth < MUI_SM_BREAKPOINT) {
+      setOpen(!isSidebarOpen);
+    }
   }, [isSidebarOpen]);
 
   useEffect(() => {
