@@ -34,10 +34,6 @@ const baseTheme: ThemeOptions = {
     borderRadius: 12,
   },
   spacing: 8,
-  // breakpoints:{
-  //   xs:480,
-  //   md:
-  // }
 };
 
 export const lightTheme = createTheme({
